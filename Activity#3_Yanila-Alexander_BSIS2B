@@ -1,0 +1,52 @@
+<?php
+
+// Activity #3 - Grade Evaluator
+// Name: Alexander V. Yanila
+
+$yanila_CT_WA = 90;
+$yanila_DSA = 85;
+$yanila_RWL = 88;
+$yanila_PEH = 84;
+$yanila_CCIM = 88;
+
+$yanila_average = (
+    $yanila_CT_WA +
+    $yanila_DSA +
+    $yanila_RWL +
+    $yanila_PEH +
+    $yanila_CCIM
+) / 5;
+
+if ($yanila_average >= 74.5) {
+    $yanila_remarks = "Passed";
+} else {
+    $yanila_remarks = "Failed";
+}
+
+if ($yanila_average >= 90) {
+    $yanila_letter = "A";
+} elseif ($yanila_average >= 80) {
+    $yanila_letter = "B";
+} elseif ($yanila_average >= 70) {
+    $yanila_letter = "C";
+} elseif ($yanila_average >= 60) {
+    $yanila_letter = "D";
+} else {
+    $yanila_letter = "F";
+}
+
+echo "=== GRADE EVALUATOR ===" . PHP_EOL;
+echo PHP_EOL;
+
+echo "CT-WA: $yanila_CT_WA" . PHP_EOL;
+echo "DSA: $yanila_DSA" . PHP_EOL;
+echo "RWL: $yanila_RWL" . PHP_EOL;
+echo "PEH: $yanila_PEH" . PHP_EOL;
+echo "CCIM: $yanila_CCIM" . PHP_EOL;
+echo PHP_EOL;
+
+echo "Average: " . number_format($yanila_average, 2) . PHP_EOL;
+echo "Remarks: $yanila_remarks" . PHP_EOL;
+echo "Letter Grade: $yanila_letter" . PHP_EOL;
+
+?>
